@@ -7,7 +7,8 @@
 - [License](##license)
 
 ## Overview
-abstract
+PhaseRNA is an interpretable deep learning framework for predicting RNA phase separation propensity directly from primary sequence. The toolkit takes RNA sequences as input and produces both a global phase separation score and nucleotide-level attribution scores, enabling fine-grained interpretation of position-specific contributions.
+By coupling predictive modeling with sequence-level interpretability, PhaseRNA supports quantitative assessment of RNA phase separation potential and facilitates mechanistic analysis of sequence-encoded regulatory signals.
 
 ## System Requirements
 
